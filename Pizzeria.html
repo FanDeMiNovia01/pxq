@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PXQ.PIZZAS</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main>
+
+  <header>
+    <nav class="navbar">
+      <img src="Logo.jpg" alt="PXQ Pizzas" />
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#" id="carrito-navbar">🛒</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h2>Las mejores pizzas caseras del barrio</h2>
+    <p>Hechas con amor y los ingredientes más frescos.</p>
+    <a href="#menu" class="btn">Ver menú</a>
+  </section>
+
+  <div id="carrito-panel" class="carrito-panel">
+    <div class="carrito-header">
+      <h2>Su Pedido</h2>
+      <button id="cerrar-carrito" class="cerrar-carrito">✖</button>
+    </div>
+
+    <ul id="lista-carrito" class="lista-carrito"></ul>
+
+    <div class="carrito-total">
+      <p>Total: <span id="total">$0</span></p>
+    </div>
+
+    <button id="comprar-btn" class="comprar-btn">Comprar</button>
+    <button id="vaciar-carrito" class="vaciar-btn">Vaciar carrito</button>
+  </div>
+
+  <section id="menu" class="menu-section">
+    <h2>Nuestro Menú</h2>
+
+    <div class="menu-categorias">
+      <a href="#pizzas">🍕 Pizzas</a>
+      <a href="#empanadas">🥟 Empanadas</a>
+      <a href="#postres">🍰 Postres</a>
+      <a href="#acompanamientos">🍟 Acompañamientos</a>
+    </div>
+
+    <h2 id="pizzas">Pizzas</h2>
+    <div class="grid-productos">
+
+      <div class="producto">
+        <img src="clasica.webp" alt="Pizza Muzzarella">
+        <h3>Muzzarella</h3>
+        <p>La Clásica para llenar.</p>
+        <span class="precio">$10.000</span>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="fugazza.webp" alt="Pizza Fugazza">
+        <h3>Fugazza</h3>
+        <p>Cebolla dorada y queso.</p>
+        <span class="precio">$11.000</span>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="napolitana.webp" alt="Pizza Napolitana">
+        <h3>Napolitana</h3>
+        <p>Tomate, ajo y provenzal.</p>
+        <span class="precio">$12.000</span>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="cebolla.webp" alt="Pizza Fugazza con Jamón">
+        <h3>Fugazza con Jamón</h3>
+        <p>Cebolla, queso y jamón.</p>
+        <span class="precio">$12.500</span>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="Morrone.webp" alt="Pizza Jamón y Morrones">
+        <h3>Jamón y Morrones</h3>
+        <p>Jamón, morrones y mucho queso.</p>
+        <span class="precio">$13.500</span>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto">
+        <img src="calabreza.webp" alt="Pizza Calabresa">
+        <h3>Calabresa</h3>
+        <p>Picante y con sabor intenso.</p>
+        <span class="precio">$13.500</span>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+    </div>
+
+    <h2 id="empanadas">Empanadas</h2>
+    <div class="grid-productos">
+    </div>
+
+    <h2 id="postres">Postres</h2>
+    <div class="grid-productos">
+    </div>
+
+    <h2 id="acompanamientos">Acompañamientos</h2>
+    <div class="grid-productos">
+    </div>
+
+  </section>
+  </main>
+
+  <footer id="contacto">
+    <p>© 2025 PXQ.PIZZAS</p>
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
